@@ -1,0 +1,6 @@
+{
+  "name": "IsoTide Studio",
+  "description": "Pixel-art isometric water tile animator that outputs seamless, pixel-snapped sprite sheets and JSON metadata for Godot 4 TileMapLayer and AnimatedSprite2D.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
